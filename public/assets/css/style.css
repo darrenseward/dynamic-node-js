@@ -73,6 +73,11 @@ a:focus {
   font-size: 30px;
   text-transform: uppercase;
 }
+.section_heading .red h2{
+    color: #EB001F;
+    font-size: 30px;
+    text-transform: uppercase;
+}
 .bordered-icon {
   color: #ff4157;
   padding: 0 10px;
@@ -104,6 +109,15 @@ a:focus {
 	float:left;
 	width:100%;
 	margin-bottom:50px;
+}
+.section_content h2{
+    font-size: 30px;
+    text-transform: uppercase;
+}
+.section_content .red h2{
+    color: #EB001F;
+    font-size: 30px;
+    text-transform: uppercase;
 }
 #return-to-top{
     position: fixed;
