@@ -12,23 +12,24 @@
     "hbs": "~4.0.4",
     "http-errors": "~1.6.3",
     "jquery": "^3.5.1",
+    "jumanji": "^0.1.1",
+    "useragent": "^2.0.9",
     "morgan": "~1.9.1"
   },
   "description": "327A Riverwood Best Brothel In Sydney",
   "main": "app.js",
   "author": "327A Riverwood",
-"browserslist": {
-"production": [
-">0.2%",
-"not dead",
-"not op_mini all"
-],
-"development": [
-"last 1 chrome version",
-"last 1 firefox version",
-"last 1 safari version"
-]
-},
-"proxy": "http://localhost:8080",
-"devDependencies": {}
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "proxy": "http://localhost:3000"
 }
