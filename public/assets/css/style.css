@@ -196,7 +196,7 @@ a:focus {
 	width:100%;
 	padding-top: 50px;
 	padding-bottom:50px;
-	background: url(../images/page_header.webp) no-repeat center center #EEE1D0;
+	background: url(../images/page_header.jpg) no-repeat center center #EEE1D0;
 	background-size: cover;
 	position:relative;
 }
@@ -270,7 +270,7 @@ a:focus {
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    background: url(../images/327heroimg_option1.webp) 50% 0 repeat-y;
+    background: url(../images/327heroimg_option1.jpg) 50% 0 repeat-y;
     position: relative;
     min-height: 850px;
 }
@@ -280,7 +280,7 @@ a:focus {
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    background: url(../images/327heroimg_option5.webp);
+    background: url(../images/327heroimg_option5.jpg) 50% 0 repeat-y;
     position: relative;
     min-height: 850px;
 }
@@ -291,7 +291,7 @@ a:focus {
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    background: url(../images/327heroimg_option3.webp);
+    background: url(../images/327heroimg_option3.jpg) 50% 0 repeat-y;
     position: relative;
     min-height: 850px;
 }

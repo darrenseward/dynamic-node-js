@@ -6,7 +6,7 @@ var logger = require('morgan');
 
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
-var useragent = require('useragent');
+
 var app = express();
 
 
@@ -25,27 +25,6 @@ app.use('/', indexRouter);
 app.use('/users', usersRouter);
 
 
-
-function _isAnySafari(ua) {
-  return useragent.is(ua).safari || useragent.is(ua).mobile_safari;
-}
-
-function _isMaxAgeZero(cc) {
-  return cc === 'max-age=0';
-}
-
-function _isBadSafari(req) {
-  var ua = req.get('user-agent'),
-      cc = req.get('cache-control');
-  return _isAnySafari(ua) && _isMaxAgeZero(cc);
-}
-
-module.exports = function (req, res, next) {
-  if (_isBadSafari(req)) {
-    req.headers['cache-control'] = 'no-cache';
-  }
-  next();
-};
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {

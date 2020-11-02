@@ -12,5 +12,3 @@ handlers:
     redirect_http_response_code: 301
     script: auto
 
-    static_dir: public/assets
-    expiration: 30d
