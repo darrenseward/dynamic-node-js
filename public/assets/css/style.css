@@ -270,7 +270,7 @@ a:focus {
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    background: url(../images/327heroimg_option1.jpg) 50% 0 repeat-y;
+    background: url(../images/327heroimg_option1.jpg) 50% 0 no-repeat ;
     position: relative;
     min-height: 850px;
 }
@@ -280,7 +280,7 @@ a:focus {
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    background: url(../images/327heroimg_option5.jpg) 50% 0 repeat-y;
+    background: url(../images/327heroimg_option5.jpg) 50% 0 no-repeat;
     position: relative;
     min-height: 850px;
 }
@@ -291,7 +291,7 @@ a:focus {
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    background: url(../images/327heroimg_option3.jpg) 50% 0 repeat-y;
+    background: url(../images/327heroimg_option3.jpg) 50% 0 no-repeat;
     position: relative;
     min-height: 850px;
 }
@@ -302,7 +302,7 @@ a:focus {
     right: 0;
     top: 0;
     bottom: 0;
-    background: rgba(0, 0, 0, 0);
+    background:rgba(0, 0, 0, 0);
 }
 .slider-area .carousel-inner .item .carousel-captions .content {
     display: block;
@@ -310,7 +310,7 @@ a:focus {
     z-index: 999;
     overflow: hidden;
     vertical-align: middle;
-    padding-top: 150px;
+    padding-top: 250px;
     padding-bottom: 250px;
     text-align: center;
 }
@@ -323,14 +323,15 @@ a:focus {
   padding-top:140px;
 }
 .slider-area .carousel-inner .item .carousel-captions .content h1{
-	animation-delay: 0.5s;
-	margin: 0 0 10px;
+   	animation-delay: 0.5s;
+    margin: 0 0 5px;
 }
+
 .slider-area .carousel-inner .item .carousel-captions .content h2 {
   color: #fff;
   font-size: 60px;
   font-weight: 0;
-  margin: 0 0 20px;
+  margin: 0 0 10px;
   animation-delay: 1.5s;
   text-transform:uppercase;
 }
@@ -339,9 +340,9 @@ a:focus {
 
 }
 .slider-area .carousel-inner .item .carousel-captions .content p {
-  font-size: 16px;
+  font-size: 22px;
   color: rgba(255, 0, 0, 0.92);
-  margin: 0 0 30px;
+  margin: 0 0 15px;
   animation-delay: 2.5s;
 }
 .slider-area .carousel-inner .item .carousel-captions .content li{
@@ -360,7 +361,7 @@ a:focus {
   border: none;
   border-radius: 0;
   cursor: pointer;
-  font-size: 16px;
+  font-size: 22px;
   margin: 0;
   color: #fff;
   font-family: "Poppins", sans-serif;
