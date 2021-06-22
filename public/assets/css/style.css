@@ -270,7 +270,7 @@ a:focus {
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    background: url(../images/327heroimg_option1.jpg) 50% 0 no-repeat ;
+    background: url(../images/cherry_original.jpg) 50% 0 no-repeat ;
     position: relative;
     min-height: 850px;
 }
@@ -360,6 +360,12 @@ a:focus {
   color: rgba(255, 0, 0, 0.92);
   margin: 0 0 15px;
   animation-delay: 2.5s;
+}
+.slider-area .carousel-inner .item .carousel-captions .content .white p {
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.92);
+    margin: 0 0 15px;
+    animation-delay: 2.5s;
 }
 .slider-area .carousel-inner .item .carousel-captions .content li{
 	animation-delay: 3.2s;
