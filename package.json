@@ -2,9 +2,6 @@
   "name": "dynamic-node-js",
   "version": "1.0.0",
   "private": true,
-  "scripts": {
-    "start": "node ./bin/www"
-  },
   "dependencies": {
     "cookie-parser": "~1.4.4",
     "debug": "~2.6.9",
@@ -15,6 +12,9 @@
     "jumanji": "^0.1.1",
     "useragent": "^2.0.9",
     "morgan": "~1.9.1"
+  },
+  "scripts": {
+    "start": "node /bin/www"
   },
   "description": "327A Riverwood Best Brothel In Sydney",
   "main": "app.js",
